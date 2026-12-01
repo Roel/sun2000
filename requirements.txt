@@ -6,9 +6,9 @@
 #
 certifi==2026.11.20
     # via requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
-huawei-solar==3.2.2
+huawei-solar==3.2.4
     # via -r requirements.in
 idna==3.20
     # via requests
